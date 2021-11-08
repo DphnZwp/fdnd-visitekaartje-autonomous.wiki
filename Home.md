@@ -1,4 +1,5 @@
-Welcome to the fdnd-visitekaartje-autonomous wiki!
+# Welcome to the fdnd-visitekaartje-autonomous wiki!
+## Ontwerp
 ### Hier zijn de eerste schetsen die ik voor mijn visitekaartje heb gemaakt 
 ![1](https://user-images.githubusercontent.com/69635977/134559711-bd9d0e81-a597-4518-a794-d70922ccc7f0.jpg)
 
