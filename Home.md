@@ -4,7 +4,7 @@ Voordat ik aan het visitekaartje had ik informatie verzameld voor wat ik in het 
 
 ## Ontwerp
 Ik een aantal schetsen van visitekaartjes gemaakt en de beste schets uitgezocht met het advies van mijn klasgenoten. Ik had creatief nagedacht hoe ik het visitekaartje wou maken. Mijn klasgenoten zeiden dat het leuk zou zijn als ik wat tekstballontjes kon animeren.
-### Hier zijn de eerste schetsen die ik voor mijn visitekaartje heb gemaakt 
+### Hier zijn de eerste schetsen die ik voor mijn visitekaartje had gemaakt 
 ![1](https://user-images.githubusercontent.com/69635977/134559711-bd9d0e81-a597-4518-a794-d70922ccc7f0.jpg)
 
 ### Dit is de schets die ik gekozen had
