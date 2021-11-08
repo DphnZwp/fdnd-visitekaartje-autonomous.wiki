@@ -10,6 +10,7 @@ Voordat ik aan het visitekaartje had ik informatie verzameld voor wat ik in het 
 ![2](https://user-images.githubusercontent.com/69635977/134559752-45dd34ca-8268-477d-857c-4f1816fbfda2.jpg)
 
 ### Hier is het ontwerp in Adobe Illustrator uitgewerkt
+Ik had de kleur paars uitgekozen, omdat dat mijn lievelings kleur is. Daarnaast heb ik de kleuren donker blauw, oranje en paars.
 #### Voorkant:
 ![visitekaartje NIEUW](https://user-images.githubusercontent.com/69635977/134399303-54dff6cc-d797-4271-b392-896765a9f126.jpg)
 
