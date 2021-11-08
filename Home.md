@@ -31,5 +31,7 @@ Ze hadden gezegd dat mijn oude ontwerp geen duidelijke volgorde had voor het oog
 Ik heb alle kleuren, fonts, iconen en foto’s nagemaakt met de code. Daarna had ik de blokken met css flexbox naast elkaar gezet. Ik had nog nooit met flexbox gewerkt dus ik had een tutorial gevolgd. Ik vond het erg moeilijk, maar het was wel gelukt. Toen ik het visitekaartje afhad had ik moeite om het visitekaartje responsive te maken. In mijn vorige opleidingen heb ik bijna altijd met bootstrap gewerkt dus flexbox is helemaal nieuw voor mij. Daarom had ik het visitekaartje niet responsive kunnen maken voor xl, md, en sm schermen. Gelukkig was het wel gelukt om de blokken van mijn design naast elkaar te zetten met flexbox.
 
 ## Integreren
+Nadat ik klaar was met de code heb ik de link van het visitekaartje getest met Github pages. Het visitekaartje werkte goed dus ik hoefde er niets meer aan te doen.
 
 ## Testen
+Bij het testen kwam ik erachter dat het visitekaartje niet responsive was. Ook is de voorkant van het visitekaartje te hoog. Het is een beetje vervelend dat je naar beneden moet scrollen voor de knop. Het is ook een andere hoogte vergeleken de achterkant van het visitekaartje.
