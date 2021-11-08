@@ -24,3 +24,10 @@ Ik had de kleur paars uitgekozen, omdat dat mijn lievelings kleur is. Daarnaast 
 ![voorkant](https://user-images.githubusercontent.com/69635977/134399427-c6032f01-03f8-4a8d-8b48-661b432e30d9.jpg)
 
 ![achterkant2](https://user-images.githubusercontent.com/69635977/134398049-ece39a88-5ca6-475f-ac9f-a8c43b82f755.jpg)
+
+## Bouwen
+
+
+## Integreren
+
+## Testen
