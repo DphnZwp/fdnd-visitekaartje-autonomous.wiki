@@ -28,7 +28,7 @@ Ze hadden gezegd dat mijn oude ontwerp geen duidelijke volgorde had voor het oog
 ![achterkant2](https://user-images.githubusercontent.com/69635977/134398049-ece39a88-5ca6-475f-ac9f-a8c43b82f755.jpg)
 
 ## Bouwen
-
+Ik heb alle kleuren, fonts, iconen en foto’s nagemaakt met de code. Daarna had ik de blokken met css flexbox naast elkaar gezet. Ik had nog nooit met flexbox gewerkt dus ik had een tutorial gevolgd. Ik vond het erg moeilijk, maar het was wel gelukt. Toen ik het visitekaartje afhad had ik moeite om het visitekaartje responsive te maken. In mijn vorige opleidingen heb ik bijna altijd met bootstrap gewerkt dus flexbox is helemaal nieuw voor mij. Daarom had ik het visitekaartje niet responsive kunnen maken voor xl, md, en sm schermen. Gelukkig was het wel gelukt om de blokken van mijn design naast elkaar te zetten met flexbox.
 
 ## Integreren
 
