@@ -1,4 +1,7 @@
-# Welcome to the fdnd-visitekaartje-autonomous wiki!
+# Wiki visitekaartje
+## Analyseren
+Voordat ik aan het visitekaartje had ik informatie verzameld voor wat ik in het visitekaartje wil vertellen. Ik wou iets vertellen over mijn leeftijd, mijn hobby's, mijn vaardigheden, mijn opleidingen en mijn geboorteplaats. Daarna had ik naar voorbeelden gezocht van andere visitekaartjes. Ik was erachter gekomen dat de meeste kaartjes een profiel foto of een illustratie van hunzelf hebben. Daarom wou ik iets anders doen dat betekenis voor mij heeft. Ik had mijn hond uitgekozen. Ik had mijn uitgekozen, omdat het creatief is en betekenis voor mij heeft.
+
 ## Ontwerp
 ### Hier zijn de eerste schetsen die ik voor mijn visitekaartje heb gemaakt 
 ![1](https://user-images.githubusercontent.com/69635977/134559711-bd9d0e81-a597-4518-a794-d70922ccc7f0.jpg)
