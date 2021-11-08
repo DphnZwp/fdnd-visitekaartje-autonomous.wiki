@@ -19,7 +19,7 @@ Ik had de kleur paars uitgekozen, omdat dat mijn lievelings kleur is. Daarnaast 
 ![achterkant](https://user-images.githubusercontent.com/69635977/134398026-f4fa08ca-f0fb-473f-9fbc-18aa8be3d4d6.jpg)
 
 ### Toen de les over hierarchie design ging had ik een betere schets gemaakt voor een betere hierarchie in mijn ontwerp
-Ze hadden gezegd dat mijn oude ontwerp geen duidelijke volgorde had voor het oog. Het was onduidelijk om te zien welke elementen het belangrijkste zijn en op welke volgorde je moet lezen. Daarom heb ik een nieuwe ontwerp gemaakt met een betere hierarchie./
+Ze hadden gezegd dat mijn oude ontwerp geen duidelijke volgorde had voor het oog. Het was onduidelijk om te zien welke elementen het belangrijkste zijn en op welke volgorde je moet lezen. Daarom heb ik een nieuwe ontwerp gemaakt met een betere hierarchie.\
 ![3](https://user-images.githubusercontent.com/69635977/134559803-f9a01ecd-1978-42b9-883c-f01168223c01.jpg)
 
 ### Hier is het verbeterde ontwerp in Adobe Illustrator uitgewerkt
